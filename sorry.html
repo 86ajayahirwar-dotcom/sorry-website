@@ -1,0 +1,95 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>I'm Sorry</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fff0f5;
+      color: #333;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      overflow: hidden;
+    }
+
+    @keyframes popIn {
+      0% {
+        opacity: 0;
+        transform: scale(0.8) translateY(30px);
+      }
+      100% {
+        opacity: 1;
+        transform: scale(1) translateY(0);
+      }
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      max-width: 500px;
+      text-align: center;
+      animation: popIn 1.2s ease-out both;
+    }
+
+    h1 {
+      color: #e75480;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 18px;
+      line-height: 1.5;
+    }
+
+    button {
+      margin-top: 25px;
+      padding: 12px 24px;
+      border: none;
+      background-color: #e75480;
+      color: white;
+      font-size: 16px;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: transform 0.2s ease, background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #d63f6e;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <h1>I'm Sorry 💔</h1>
+    <p id="apologyText">
+      Dear [Jarin Subah],<br><br>
+      I'm truly sorry if I upset you.<br>
+      That was never my intention.<br>
+      You are important to me, and I hate that you're hurt.<br><br>
+      Please forgive me when you're ready.<br>
+      I'm here and I care. 💛
+    </p>
+
+    <button onclick="sendLove()">Send a Hug</button>
+  </div>
+
+  <script>
+    function sendLove() {
+      document.getElementById("apologyText").innerHTML = `
+        💖 A big warm hug sent to you, [Jarin Subah]! 💖<br><br>
+        I hope it brings a smile. Let's talk when you're ready.
+      `;
+    }
+  </script>
+
+</body>
+</html>
